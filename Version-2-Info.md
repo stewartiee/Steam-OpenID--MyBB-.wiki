@@ -12,7 +12,7 @@ There are now 2 ways in which you can connect with Steam:
  - You can link an existing forum account with Steam.
 There is a new page within the User Control Panel that let's existing users link their Steam account.
 
-Things still to do
+## Things still to do
 - - -
 - Finish locale strings
 - Add Steam profile to the forum profile
